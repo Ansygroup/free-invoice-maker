@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Freelance Writer Invoice Template (Free, Online)</title><meta name="description" content="Free invoice template for freelance writers. Per word, per article or hourly. Save as PDF."><link rel="canonical" href="https://ansygroup.github.io/free-invoice-maker/freelance-writer-invoice.html">
+<meta property="og:title" content="Freelance Writer Invoice Template (Free, Online)"><meta property="og:description" content="Free invoice template for freelance writers. Per word, per article or hourly. Save as PDF."><meta property="og:type" content="website"><meta property="og:url" content="https://ansygroup.github.io/free-invoice-maker/freelance-writer-invoice.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Freelance Writer Invoice", "url": "https://ansygroup.github.io/free-invoice-maker/freelance-writer-invoice.html", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<style>
+:root{--y:#f5c518;--ink:#16181d;--mut:#5b6270;--bd:#e3e6ec}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#f7f8fa}
+header{background:var(--ink);color:#fff;padding:36px 20px;text-align:center}header h1{margin:0 0 6px;font-size:2rem}header p{margin:0;color:#c9ced8}
+main{max-width:980px;margin:0 auto;padding:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:800px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:18px}
+label{display:block;font-size:.8rem;color:var(--mut);margin:10px 0 3px}input,textarea,select{width:100%;padding:8px;border:1px solid var(--bd);border-radius:8px;font:inherit}
+textarea{min-height:60px}.row{display:grid;grid-template-columns:3fr 1fr 1fr auto;gap:6px;margin-bottom:6px}
+button{background:var(--y);border:0;border-radius:8px;padding:10px 16px;font-weight:700;cursor:pointer;color:var(--ink)}button.g{background:#eceef3}
+#inv{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:28px;min-height:520px}
+#inv h2{margin:0;font-size:1.6rem;letter-spacing:2px}#inv table{width:100%;border-collapse:collapse;margin:16px 0}#inv th,#inv td{padding:6px;border-bottom:1px solid var(--bd);text-align:left}#inv td.n,#inv th.n{text-align:right}
+.tot{text-align:right}.tot b{font-size:1.2rem}.pre{white-space:pre-line;color:var(--mut)}
+.cta{background:#fff8d6;border:1px solid var(--y);border-radius:12px;padding:16px;margin:20px 0}
+article{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:20px;margin-top:20px}article h2{margin-top:0}
+footer{text-align:center;color:var(--mut);padding:30px 20px;font-size:.85rem}nav.l{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:10px 0}nav.l a{color:var(--ink);font-size:.85rem}
+@media print{header,.card.f,.cta,article,footer,nav,.bar{display:none!important}body{background:#fff}main{padding:0}.grid{display:block}#inv{border:0}}
+</style></head><body>
+<header><h1>Freelance Writer Invoice</h1><p>Per word, per article or per hour.</p></header>
+<main>
+<div class="grid">
+<div class="card f">
+<label>Your name / business</label><input id="from" value="">
+<label>Your address and email</label><textarea id="fa"></textarea>
+<label>Client name</label><input id="to">
+<label>Client address</label><textarea id="ta"></textarea>
+<div class="row" style="margin-top:10px"><div><label>Invoice #</label><input id="no" value="INV-001"></div><div><label>Date</label><input id="dt" type="date"></div><div><label>Due</label><input id="du" type="date"></div><div><label>Currency</label><select id="cur"><option>$</option><option>€</option><option>£</option><option>CA$</option><option>A$</option></select></div></div>
+<label>Line items: Article, quantity, price</label><div id="items"></div>
+<button class="g" onclick="addRow()">+ Add line</button>
+<div class="row" style="margin-top:10px;grid-template-columns:1fr 1fr 1fr"><div><label>Tax %</label><input id="tax" type="number" value="0" min="0"></div><div><label>Discount</label><input id="disc" type="number" value="0" min="0"></div><div></div></div>
+<label>Payment details and notes</label><textarea id="notes" placeholder="Bank / PayPal / terms, e.g. Net 14"></textarea>
+<div class="bar" style="margin-top:12px"><button onclick="window.print()">Save as PDF / Print</button> <button class="g" onclick="clearAll()">Reset</button></div>
+<p style="font-size:.8rem;color:var(--mut)">Your data never leaves your browser. In the print window pick "Save as PDF".</p>
+</div>
+<div id="inv"></div>
+</div>
+<div class="cta"><b>Want ready-made templates?</b> Get the Freelancer Business Kit on Payhip: invoice, contract and proposal templates you can edit.
+<a href="https://payhip.com/stashcamp" rel="noopener"><button style="margin-left:8px">See the kit</button></a></div>
+<article>
+<h2>How to write an invoice that gets paid</h2>
+<p>An invoice needs a unique number, your details, your client's details, the date, the due date, a clear list of what you charged for, the total, and how to pay you. Leave any of these out and payment slows down.</p>
+<ul><li><b>Number every invoice.</b> Use a simple pattern such as INV-001. It helps both sides track payments.</li><li><b>Set a due date.</b> Net 7, Net 14 or Net 30 are common. Say it in the notes.</li><li><b>Be specific.</b> "Logo design, 3 concepts, 2 revisions" beats "Design work".</li><li><b>Add payment details.</b> Bank transfer, PayPal or a payment link. Fewer questions means faster payment.</li><li><b>Check tax rules.</b> Whether you must charge VAT or sales tax depends on your country and your client. Ask an accountant if unsure. This tool only adds the percentage you enter.</li></ul>
+<h2>FAQ</h2>
+<p><b>Is it really free?</b> Yes. No signup, no watermark, no limit.</p>
+<p><b>Where is my data stored?</b> Only in your browser while the page is open. Nothing is sent to a server.</p>
+<p><b>How do I get a PDF?</b> Click "Save as PDF / Print" and choose "Save as PDF" as the printer.</p>
+<p><b>Is this legal advice?</b> No. Invoice rules differ by country. Check local requirements.</p>
+</article>
+<nav class="l"><a href="https://ansygroup.github.io/free-invoice-maker/freelancer-invoice-template.html" >Freelancer Invoice Template</a><a href="https://ansygroup.github.io/free-invoice-maker/graphic-design-invoice.html" >Graphic Design Invoice</a><a href="https://ansygroup.github.io/free-invoice-maker/web-developer-invoice.html" >Web Developer Invoice</a><a href="https://ansygroup.github.io/free-invoice-maker/consulting-invoice.html" >Consulting Invoice</a><a href="https://ansygroup.github.io/free-invoice-maker/photography-invoice.html" >Photography Invoice</a><a href="https://ansygroup.github.io/free-invoice-maker/cleaning-service-invoice.html" >Cleaning Service Invoice</a><a href="https://ansygroup.github.io/free-invoice-maker/contractor-invoice.html" >Contractor Invoice</a><a href="https://ansygroup.github.io/free-invoice-maker/freelance-writer-invoice.html" >Freelance Writer Invoice</a></nav>
+</main>
+<footer>Free Invoice Maker by Stash Camp. <a href="https://payhip.com/stashcamp">Templates</a></footer>
+<script>
+const $=id=>document.getElementById(id);const items=$("items");
+function addRow(d,q,p){const r=document.createElement("div");r.className="row";r.innerHTML='<input placeholder="Description" value="'+(d||"")+'"><input type="number" min="0" step="any" value="'+(q||1)+'"><input type="number" min="0" step="any" value="'+(p||0)+'"><button class="g" onclick="this.parentNode.remove();render()">x</button>';r.querySelectorAll("input").forEach(i=>i.oninput=render);items.appendChild(r);render()}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function render(){const c=$("cur").value;let sub=0,rows="";items.querySelectorAll(".row").forEach(r=>{const i=r.querySelectorAll("input"),q=+i[1].value||0,p=+i[2].value||0,t=q*p;sub+=t;if(i[0].value||t)rows+="<tr><td>"+esc(i[0].value)+'</td><td class="n">'+q+'</td><td class="n">'+c+p.toFixed(2)+'</td><td class="n">'+c+t.toFixed(2)+"</td></tr>"});
+const d=+$("disc").value||0,tx=(sub-d)*(+$("tax").value||0)/100,tot=sub-d+tx;
+$("inv").innerHTML='<h2>INVOICE</h2><p><b>#'+esc($("no").value)+'</b><br>Date: '+esc($("dt").value)+'<br>Due: '+esc($("du").value)+'</p><div style="display:flex;justify-content:space-between;gap:20px"><div><b>From</b><br>'+esc($("from").value)+'<div class="pre">'+esc($("fa").value)+'</div></div><div><b>Bill to</b><br>'+esc($("to").value)+'<div class="pre">'+esc($("ta").value)+'</div></div></div><table><tr><th>Description</th><th class="n">Qty</th><th class="n">Price</th><th class="n">Amount</th></tr>'+rows+'</table><div class="tot">Subtotal: '+c+sub.toFixed(2)+(d?'<br>Discount: -'+c+d.toFixed(2):'')+(tx?'<br>Tax: '+c+tx.toFixed(2):'')+'<br><b>Total: '+c+tot.toFixed(2)+'</b></div><p class="pre"><b>Notes</b>\n'+esc($("notes").value)+'</p>'}
+function clearAll(){document.querySelectorAll(".card.f input:not([type=number]),.card.f textarea").forEach(e=>e.value="");items.innerHTML="";addRow("",1,0);$("no").value="INV-001";render()}
+document.querySelectorAll(".card.f input,.card.f textarea,.card.f select").forEach(e=>{e.oninput=render;e.onchange=render});
+const t=new Date().toISOString().slice(0,10);$("dt").value=t;addRow("Article",1,100);
+</script></body></html>
